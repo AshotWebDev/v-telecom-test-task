@@ -1,0 +1,170 @@
+// menuData.ts
+export const sidebarMenu = [
+  {
+    section: "MAIN",
+    items: [
+      {
+        key: "dashboard",
+        label: "Dashboard",
+        icon: "LayoutDashboard",
+        badge: "2",
+        badgeColor: "violet",
+      },
+      { key: "calendar", label: "Calendar", icon: "Calendar" },
+      {
+        key: "email",
+        label: "Email",
+        icon: "Mail",
+        subMenu: [
+          { label: "Inbox" },
+          { label: "Email Read" },
+          { label: "Email Compose" },
+        ],
+      },
+      {
+        key: "chat",
+        label: "Chat",
+        icon: "MessageSquare",
+        badge: "Hot",
+        badgeColor: "red",
+      },
+      {
+        key: "kanban",
+        label: "Kanban Board",
+        icon: "Kanban",
+        badge: "New",
+        badgeColor: "green",
+      },
+    ],
+  },
+  {
+    section: "COMPONENTS",
+    items: [
+      {
+        key: "ui",
+        label: "UI Elements",
+        icon: "Layers",
+        subMenu: [
+          { label: "Alerts" },
+          { label: "Buttons" },
+          { label: "Badge" },
+          { label: "Cards" },
+          { label: "Carousel" },
+          { label: "Dropdowns" },
+          { label: "Utilities", badge: "New", badgeColor: "green" },
+          { label: "Grid" },
+          { label: "Images" },
+          { label: "Lightbox" },
+          { label: "Modals" },
+          { label: "Colors", badge: "New", badgeColor: "yellow" },
+          { label: "Offcanvas", badge: "New", badgeColor: "yellow" },
+          { label: "Pagination" },
+          { label: "Popover & Tooltips" },
+          { label: "Range Slider" },
+          { label: "Session Timeout" },
+          { label: "Progress Bars" },
+          { label: "Tabs & Accordions" },
+          { label: "Typography" },
+          { label: "Video" },
+        ],
+      },
+      {
+        key: "forms",
+        label: "Forms",
+        icon: "FileText",
+        badge: "6",
+        badgeColor: "green",
+        subMenu: [
+          { label: "Form Elements" },
+          { label: "Form Advanced" },
+          { label: "Form Validation" },
+          { label: "Form Editors" },
+          { label: "Form File Upload" },
+          { label: "Form Xeditable" },
+        ],
+      },
+      {
+        key: "charts",
+        label: "Charts",
+        icon: "BarChart3",
+        subMenu: [
+          { label: "Apex Charts" },
+          { label: "Chartjs Chart" },
+          { label: "Sparkline Chart" },
+          { label: "C3 Chart" },
+          { label: "Jquery Knob Chart" },
+        ],
+      },
+      {
+        key: "tables",
+        label: "Tables",
+        icon: "Table",
+        subMenu: [
+          { label: "Basic Tables" },
+          { label: "Data Tables" },
+          { label: "Responsive Tables" },
+          { label: "Editable Tables" },
+        ],
+      },
+      {
+        key: "icons",
+        label: "Icons",
+        icon: "Smile",
+        subMenu: [
+          { label: "Material Design" },
+          { label: "Icon Icons" },
+          { label: "Font Awesome" },
+          { label: "Themify Icons" },
+          { label: "Dripicons" },
+          { label: "Typicons Icons" },
+        ],
+      },
+      {
+        key: "maps",
+        label: "Maps",
+        icon: "MapPin",
+        badge: "2",
+        badgeColor: "red",
+        subMenu: [{ label: "Google Maps" }, { label: "Vector Maps" }],
+      },
+    ],
+  },
+  {
+    section: "EXTRAS",
+    items: [
+      {
+        key: "auth",
+        label: "Authentication",
+        icon: "UserCog",
+        subMenu: [
+          { label: "Login" },
+          { label: "Register" },
+          { label: "Recover Password" },
+          { label: "Lock Screen" },
+        ],
+      },
+      {
+        key: "extra_pages",
+        label: "Exta Pages",
+        icon: "FileText",
+        subMenu: [
+          { label: "Timeline" },
+          { label: "Invoice" },
+          { label: "Directory" },
+          { label: "Blank Page" },
+          { label: "Error 404" },
+          { label: "Error 500" },
+        ],
+      },
+      {
+        key: "multi_level",
+        label: "Multi Level",
+        icon: "CopyX",
+        subMenu: [
+          { label: "Level 1.1" },
+          { label: "Level 1.2" }
+        ],
+      }
+    ],
+  },
+];

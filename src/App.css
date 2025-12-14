@@ -1,0 +1,50 @@
+/* @import "tailwindcss"; */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --bg-color: #f9fafb;
+  --text-color: #1F2431;
+  --card-bg: #ffffff;
+  --primary-color: #7c3aed;
+  --secondary-color: #6366f1;
+  --scroll_track_color: #f9fafb;
+  --scroll_thumb_color: #eee;
+}
+
+/* Dark mode variables */
+.dark {
+  --bg-color: #1F2431;
+  --text-color: #f9fafb;
+  --card-bg: #111827;
+  --primary-color: #8b5cf6;
+  --secondary-color: #818cf8;
+  --scroll_track_color: #1F2431;
+  --scroll_thumb_color: #4B5563;
+}
+
+/* Apply variables */
+body {
+  @apply bg-[var(--bg-color)] text-[var(--text-color)];
+}
+
+
+.scrollbar-custom::-webkit-scrollbar {
+  width: 2px; 
+  height: 2px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: var(--scroll_track_color);
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background-color: var(--scroll_thumb_color);
+  border-radius: 2px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-button {
+  display: none;
+}
